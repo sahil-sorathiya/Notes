@@ -48,7 +48,6 @@ StringBuilder sb = new StringBuilder();
 
 Creates an empty builder with a default capacity of **16**.
 
----
 
 ### 2. With initial capacity
 
@@ -62,8 +61,6 @@ Creates an empty builder with capacity **100**.
 sb.length();    // 0
 sb.capacity();  // 100
 ```
-
----
 
 ### 3. With a `String`
 
@@ -89,8 +86,6 @@ So for `"Hello"`:
 capacity = 21
 ```
 
----
-
 ### 4. With a `CharSequence`
 
 ```java
@@ -113,8 +108,6 @@ StringBuilder sb = new StringBuilder("Hello");
 String s = sb.toString();
 ```
 
----
-
 ### `charAt()`
 
 Gets the character at an index.
@@ -132,8 +125,6 @@ Output:
 ```text
 e
 ```
-
----
 
 ### `append()`
 
@@ -162,8 +153,6 @@ sb.append(true);
 sb.append('A');
 ```
 
----
-
 ### `setCharAt()`
 
 You can directly change a character:
@@ -190,8 +179,6 @@ String s = "Hello";
 // s.charAt(0) = 'Y';  // ❌
 ```
 
----
-
 ### `insert()`
 
 ```java
@@ -209,8 +196,6 @@ Hello Java World
 ```
 
 The index is where the insertion happens.
-
----
 
 ### `delete()`
 
@@ -230,8 +215,6 @@ Hello
 
 `delete(start, end)` uses an **exclusive `end` index**, just like `substring()`.
 
----
-
 ### `deleteCharAt()`
 
 ```java
@@ -247,8 +230,6 @@ Output:
 ```text
 Helo
 ```
-
----
 
 ### `reverse()`
 
@@ -268,8 +249,6 @@ Output:
 olleh
 ```
 
----
-
 ### `length()`
 
 ```java
@@ -284,8 +263,6 @@ Output:
 5
 ```
 
----
-
 ### `replace()`
 
 Replaces characters from `start` to `end - 1`.
@@ -298,8 +275,6 @@ sb.replace(6, 11, "Java");
 System.out.println(sb);
 // Hello Java
 ```
-
----
 
 ### `capacity()`
 
@@ -325,8 +300,6 @@ System.out.println(sb.capacity());
 // 100
 ```
 
----
-
 ### `ensureCapacity()`
 
 Ensures that the builder has at least the specified capacity.
@@ -340,8 +313,6 @@ System.out.println(sb.capacity());
 ```
 
 The capacity will be **at least 100**.
-
----
 
 ### `substring()`
 
@@ -362,8 +333,6 @@ You can also use:
 String s = sb.substring(6);
 ```
 
----
-
 ### `indexOf()`
 
 Finds the first occurrence of a string.
@@ -375,8 +344,6 @@ System.out.println(sb.indexOf("World"));
 // 6
 ```
 
----
-
 ### `lastIndexOf()`
 
 Finds the last occurrence.
@@ -387,8 +354,6 @@ StringBuilder sb = new StringBuilder("Hello World World");
 System.out.println(sb.lastIndexOf("World"));
 // 12
 ```
-
----
 
 ### `setLength()`
 
@@ -415,8 +380,6 @@ System.out.println(sb);
 
 The extra positions contain `'\0'` characters.
 
----
-
 ### `getChars()`
 
 Copies characters into a `char[]`.
@@ -434,8 +397,6 @@ Now `arr` contains:
 ```text
 ['H', 'e', 'l', 'l', 'o']
 ```
-
----
 
 ## The ones you should memorize for DSA
 
@@ -477,8 +438,6 @@ System.out.println(sb.capacity()); // 16
 
 So **length ≠ capacity**.
 
----
-
 ### Convert to String
 
 Eventually, you often need an actual `String`:
@@ -488,8 +447,6 @@ StringBuilder sb = new StringBuilder("Hello");
 
 String s = sb.toString();
 ```
-
----
 
 ## `String` vs `StringBuilder`
 

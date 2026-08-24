@@ -16,8 +16,6 @@ names.forEach(System.out::println);
 
 The `::` operator is called the **method reference operator**.
 
----
-
 ## 1. Static Method References
 
 ### Syntax
@@ -60,8 +58,6 @@ Output:
 25
 ```
 
----
-
 ### Another Example
 
 ```java
@@ -85,8 +81,6 @@ Integer::parseInt
 ```
 
 is a static method reference.
-
----
 
 ## 2. Instance Method References
 
@@ -125,8 +119,6 @@ Output:
 ```text
 JAVA
 ```
-
----
 
 ### B. Instance Method of an Arbitrary Object of a Type
 
@@ -176,8 +168,6 @@ means roughly:
 s -> s.toUpperCase()
 ```
 
----
-
 ### Another Example
 
 ```java
@@ -192,8 +182,6 @@ Comparator<String> cmp =
 ```
 
 The first parameter becomes the object on which the method is called.
-
----
 
 ## 3. Constructor References
 
@@ -235,8 +223,6 @@ Usage:
 Employee e = s.get();
 ```
 
----
-
 ### Constructor with Parameters
 
 ```java
@@ -269,8 +255,6 @@ Usage:
 Employee e = f.apply("Sahil");
 ```
 
----
-
 ## Array Constructor Reference
 
 You can even create arrays.
@@ -300,8 +284,6 @@ Creates:
 ```java
 new int[10]
 ```
-
----
 
 ## Summary
 

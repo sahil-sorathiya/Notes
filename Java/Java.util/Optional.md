@@ -6,8 +6,6 @@
 import java.util.Optional;
 ```
 
----
-
 ### Creating an Optional
 
 ```java
@@ -24,8 +22,6 @@ Optional<String> maybeNull = Optional.ofNullable(someStringThatCouldBeNull);
 // If value → Optional with that value
 ```
 
----
-
 ### Checking presence
 
 ```java
@@ -39,8 +35,6 @@ empty.isPresent(); // false
 empty.isEmpty();   // true
 ```
 
----
-
 ### Extracting the value — all methods
 
 #### `.get()` — raw extract, unsafe
@@ -51,8 +45,6 @@ String val = opt.get(); // "hello"
 Optional<String> empty = Optional.empty();
 empty.get(); // 💥 NoSuchElementException — never use without isPresent() check
 ```
-
----
 
 #### `.orElse()` — fallback value
 ```java
@@ -66,8 +58,6 @@ String val = Optional.empty().orElse("default");
 String val = Optional.of("hello").orElse(expensiveMethod());
 // expensiveMethod() runs even though "hello" exists — wasteful
 ```
-
----
 
 #### `.orElseGet()` — fallback via lambda (lazy)
 ```java
@@ -87,8 +77,6 @@ String val = Optional.of("hello").orElseGet(() -> expensiveMethod());
 // For expensive operations (DB call, network): always use orElseGet
 ```
 
----
-
 #### `.orElseThrow()` — extract or throw ✅ most common
 ```java
 // Java 10+ — default throws NoSuchElementException
@@ -103,8 +91,6 @@ String val = Optional.empty()
 UrlMapping mapping = urlRepository.findByShortCode(shortCode)
                                   .orElseThrow(() -> new IllegalArgumentException("Short code not found: " + shortCode));
 ```
-
----
 
 ### Transforming the value — without unwrapping
 
@@ -124,8 +110,6 @@ String url = urlRepository.findByShortCode("abc")
                           .orElseThrow(() -> new IllegalArgumentException("Not found"));
 ```
 
----
-
 #### `.flatMap()` — when your transform also returns an Optional
 ```java
 // Problem: map() would create Optional<Optional<String>>
@@ -137,8 +121,6 @@ Optional<Optional<String>> nested = shortCode.map(code -> urlRepository.findOrig
 Optional<String> url = shortCode.flatMap(code -> urlRepository.findOriginalUrl(code));
 // → Optional<String>  clean
 ```
-
----
 
 #### `.filter()` — keep value only if condition passes
 ```java
@@ -157,8 +139,6 @@ urlRepository.findByShortCode(code)
              .orElseThrow(() -> new IllegalArgumentException("Link expired"));
 ```
 
----
-
 ### Consuming the value — side effects
 
 #### `.ifPresent()` — run code if value exists
@@ -171,8 +151,6 @@ Optional.empty().ifPresent(val -> System.out.println("Found: " + val));
 // nothing happens
 ```
 
----
-
 #### `.ifPresentOrElse()` — Java 9+ handle both cases
 ```java
 urlRepository.findByShortCode("abc")
@@ -181,8 +159,6 @@ urlRepository.findByShortCode("abc")
                  ()      -> log.warn("Short code not found")
              );
 ```
-
----
 
 ### Full method reference
 
@@ -202,8 +178,6 @@ urlRepository.findByShortCode("abc")
 | `.filter(predicate)` | `Optional<T>` | empty Optional | Keep or discard |
 | `.ifPresent(fn)` | `void` | nothing | Side effect |
 | `.ifPresentOrElse(fn, fn)` | `void` | calls else fn | Java 9+ |
-
----
 
 ### Common mistakes
 
@@ -227,8 +201,6 @@ public void process(Optional<String> name) { } // don't do this
 // ✅ Optional belongs only on method return types
 public Optional<UrlMapping> findByShortCode(String code) { }
 ```
-
----
 
 ### How it all connects to your code
 

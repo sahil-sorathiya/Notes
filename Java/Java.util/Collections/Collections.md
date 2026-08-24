@@ -24,8 +24,6 @@ public class Collections {
 }
 ```
 
----
-
 ## Common Operations
 
 ### 1. Sorting
@@ -55,8 +53,6 @@ Collections.sort(
 );
 ```
 
----
-
 ### 2. Binary Search
 
 Works on a sorted list.
@@ -75,8 +71,6 @@ Output:
 2
 ```
 
----
-
 ### 3. Reverse
 
 ```java
@@ -92,8 +86,6 @@ Result:
 [3, 2, 1]
 ```
 
----
-
 ### 4. Shuffle
 
 Randomly rearranges elements.
@@ -107,8 +99,6 @@ Example:
 ```text
 [2, 1, 3, 5, 4]
 ```
-
----
 
 ### 5. Swap
 
@@ -128,8 +118,6 @@ After:
 [3, 2, 1]
 ```
 
----
-
 ### 6. Fill
 
 Replace all elements.
@@ -146,8 +134,6 @@ Result:
 ```text
 [10, 10, 10]
 ```
-
----
 
 ### 7. Copy
 
@@ -169,8 +155,6 @@ Result:
 
 **Important:** destination must already have sufficient size.
 
----
-
 ### 8. Min and Max
 
 ```java
@@ -184,8 +168,6 @@ Example:
 System.out.println(Collections.min(list));
 System.out.println(Collections.max(list));
 ```
-
----
 
 ### 9. Frequency
 
@@ -205,8 +187,6 @@ Output:
 3
 ```
 
----
-
 ### 10. Disjoint
 
 Checks whether two collections share elements.
@@ -223,8 +203,6 @@ Output:
 ```text
 true
 ```
-
----
 
 ## Immutable Collection Wrappers
 
@@ -243,8 +221,6 @@ List<String> list =
     Collections.emptyList();
 ```
 
----
-
 ### Singleton Collections
 
 Contain exactly one element.
@@ -254,8 +230,6 @@ Collections.singleton("A");
 Collections.singletonList("A");
 Collections.singletonMap("k", "v");
 ```
-
----
 
 ### nCopies
 
@@ -271,8 +245,6 @@ Result:
 ```
 
 The returned list is immutable.
-
----
 
 ## Synchronized Wrappers
 
@@ -292,8 +264,6 @@ Collections.synchronizedSet(...)
 Collections.synchronizedMap(...)
 Collections.synchronizedCollection(...)
 ```
-
----
 
 ## Unmodifiable Wrappers
 
@@ -319,8 +289,6 @@ Collections.unmodifiableSet(...)
 Collections.unmodifiableMap(...)
 Collections.unmodifiableCollection(...)
 ```
-
----
 
 ## Why do we still use Collections after Java 8?
 
@@ -359,8 +327,6 @@ But `Collections` is still useful for:
 * `singletonXXX`
 * `nCopies`
 
----
-
 ## Collections vs Collection
 
 Many developers confuse these:
@@ -383,8 +349,6 @@ Collections.sort(list);
 ```
 
 Here `Collections` is a utility class.
-
----
 
 ### Interview Question
 

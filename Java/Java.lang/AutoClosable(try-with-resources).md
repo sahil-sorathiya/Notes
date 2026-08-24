@@ -42,8 +42,6 @@ br.close();
 
 when execution leaves the `try` block.
 
----
-
 ## What exactly happens?
 
 This:
@@ -67,8 +65,6 @@ try {
 ```
 
 So **try-with-resources is essentially automatic resource cleanup**.
-
----
 
 ## Why is it better?
 
@@ -114,8 +110,6 @@ catch (Exception e) {
 }
 ```
 
----
-
 ## What qualifies as a resource?
 
 The object must implement `AutoCloseable`:
@@ -153,8 +147,6 @@ Using resource
 Closing...
 ```
 
----
-
 ## Multiple resources
 
 You can open multiple resources:
@@ -176,8 +168,6 @@ fr.close()
 ```
 
 This is important: **resources are closed in reverse order of their declaration.**
-
----
 
 ### One more useful feature
 
