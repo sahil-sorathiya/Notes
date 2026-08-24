@@ -216,20 +216,20 @@
 # 7. Java I/O
 
 ### File Handling
-- File Class
-- Reading Files
-- Writing Files
+- File Class ✅
+- Reading Files ✅
+- Writing Files ✅
 
 ### Streams
-- InputStream
-- OutputStream
-- Reader
-- Writer
+- InputStream ✅
+- OutputStream ✅
+- Reader ✅
+- Writer ✅
 
 ### Serialization
-- Serializable Interface
-- Object Streams
-- Externalization
+- Serializable Interface ✅
+- Object Streams ✅
+- Externalization ✅
 
 ---
 
