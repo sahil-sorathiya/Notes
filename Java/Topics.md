@@ -258,6 +258,7 @@
 
 ### Advanced Concurrency
 - Executor Framework
+- Thread Pool
 - Callable
 - Future
 - CompletableFuture
