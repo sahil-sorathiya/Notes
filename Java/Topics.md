@@ -247,30 +247,29 @@
 # 9. Multithreading and Concurrency
 
 ### Basics
-- Thread Class
-- Runnable Interface
-- Life Cycle of Threads
+- Thread Class ✅
+- Runnable Interface ✅
+- Life Cycle of Threads ✅
 
 ### Thread Synchronization
-- synchronized
-- Locks
-- Deadlock
+- synchronized ✅
+- Locks ✅
+- Atomic Classes ✅
+- Semaphore ✅
+- CountDownLatch ✅
+- CyclicBarrier ✅
 
 ### Advanced Concurrency
-- Executor Framework
-- Thread Pool
-- Callable
-- Future
-- CompletableFuture
-- ForkJoinPool
-- CountDownLatch
-- CyclicBarrier
-- Semaphore
-- Atomic Classes
+- Executor Framework ✅
+- Thread Pool ✅
+- ForkJoinPool ✅
+- Callable ✅
+- Future ✅
+- CompletableFuture ✅
 
 ### Concurrent Collections
-- ConcurrentHashMap
-- CopyOnWriteArrayList
+- ConcurrentHashMap ✅
+- CopyOnWriteArrayList ✅ 
 
 ---
 
