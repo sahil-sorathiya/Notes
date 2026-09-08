@@ -297,28 +297,28 @@
 # 11. Stream API
 
 ### Streams
-- Creation of Streams
-- Intermediate Operations
-- Terminal Operations
+- Creation of Streams ✅
+- Intermediate Operations ✅
+- Terminal Operations ✅
 
 ### Common Operations
-- filter
-- map
-- flatMap
-- distinct
-- sorted
-- limit
-- reduce
-- collect
+- filter ✅
+- map ✅
+- flatMap ✅
+- distinct ✅
+- sorted ✅
+- limit ✅
+- reduce ✅
+- collect ✅
 
 ### Collectors
-- groupingBy
-- partitioningBy
-- joining
-- counting
-- summarizing
+- groupingBy ✅
+- partitioningBy ✅
+- joining ✅
+- counting ✅
+- summarizing ✅
 
-### Parallel Streams
+### Parallel Streams ✅
 
 ---
 
