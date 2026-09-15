@@ -88,8 +88,6 @@ s.isBlank();         // false  (Java 11+)
 * `isEmpty()` → `length() == 0`
 * `isBlank()` → empty or contains only whitespace
 
----
-
 ### 2. Access characters
 
 ```java
@@ -108,8 +106,6 @@ s.codePointCount(0, s.length());
 ```
 
 For normal DSA, `charAt()` and `toCharArray()` are the important ones.
-
----
 
 ### 3. Comparing Strings
 
@@ -150,8 +146,6 @@ Use:
 s.equals("Hello World");  // ✅
 ```
 
----
-
 ### 4. Searching
 
 ```java
@@ -174,8 +168,6 @@ You can also specify where to start searching:
 s.indexOf('o', 5);
 ```
 
----
-
 ### 5. Extracting parts of a String
 
 #### `substring()`
@@ -197,8 +189,6 @@ substring(start, end)
                   ↑
              exclusive
 ```
-
----
 
 ### 6. Modifying / transforming
 
@@ -223,8 +213,6 @@ s.stripLeading();
 s.stripTrailing();
 ```
 
----
-
 #### `replace()`
 
 ```java
@@ -239,8 +227,6 @@ You can replace strings too:
 ```java
 s.replace("banana", "apple");
 ```
-
----
 
 #### `replaceFirst()`
 
@@ -259,8 +245,6 @@ Also uses regex:
 "abc123".replaceAll("\\d", "X");
 // "abcXXX"
 ```
-
----
 
 ### 7. Splitting
 
@@ -283,8 +267,6 @@ You can specify a limit:
 ```java
 s.split(",", 2);
 ```
-
----
 
 ### 8. Joining
 
@@ -315,8 +297,6 @@ String result = String.join(" ", arr);
 // "Hello World Java"
 ```
 
----
-
 ### 9. Converting to String
 
 #### `valueOf()`
@@ -333,8 +313,6 @@ String.valueOf((Object) null); // Object - "null"
 ```
 
 Very useful when converting primitive values to String.
-
----
 
 ### 10. Formatting
 
@@ -356,8 +334,6 @@ Java 15+ also has:
 String s = "Hello %s".formatted("Sahil");
 ```
 
----
-
 ### 11. Repeating
 
 Java 11+:
@@ -371,8 +347,6 @@ Result:
 ```text
 abcabcabc
 ```
-
----
 
 ### 12. Concatenation
 
@@ -394,8 +368,6 @@ But in normal Java code you'll usually see:
 s + " World"
 ```
 
----
-
 ### 13. `matches()`
 
 Checks whether the **entire String** matches a regular expression.
@@ -409,8 +381,6 @@ Checks whether the **entire String** matches a regular expression.
 "123abc".matches("\\d+");
 // false
 ```
-
----
 
 ### 14. `lines()`
 
@@ -429,8 +399,6 @@ Hello
 World
 Java
 ```
-
----
 
 # ⭐ Methods I'd memorize for DSA
 

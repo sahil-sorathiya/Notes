@@ -1,6 +1,6 @@
 The `Iterable<T>` interface has **3 public methods**.
 
-### 1. `iterator()`
+## 1. `iterator()`
 
 ```java
 Iterator<T> iterator();
@@ -29,9 +29,7 @@ while (it.hasNext()) {
 }
 ```
 
----
-
-### 2. `forEach(Consumer<? super T> action)`
+## 2. `forEach(Consumer<? super T> action)`
 
 ```java
 default void forEach(Consumer<? super T> action)
@@ -57,9 +55,7 @@ Example:
 list.forEach(System.out::println);
 ```
 
----
-
-### 3. `spliterator()`
+## 3. `spliterator()`
 
 ```java
 default Spliterator<T> spliterator()
@@ -81,9 +77,8 @@ Example:
 Spliterator<String> sp = list.spliterator();
 ```
 
----
 
-### Summary
+## Summary
 
 | Method                         | Return Type      | Abstract/Default |
 | ------------------------------ | ---------------- | ---------------- |

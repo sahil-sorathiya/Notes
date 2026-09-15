@@ -1,12 +1,10 @@
-### What are Lambda Expressions in Java?
+# Lambda Expressions
 
 A **lambda expression** is a concise way to represent an **anonymous function** (a function without a name) that can be passed around as an object.
 
 Introduced in **Java 8**, lambdas are mainly used to implement **functional interfaces** (interfaces with exactly one abstract method).
 
----
-
-### Before Java 8
+## Without Lambda
 
 Suppose we have:
 
@@ -16,7 +14,7 @@ interface Greeting {
 }
 ```
 
-Before Java 8:
+To create anonymous class:
 
 ```java
 Greeting g = new Greeting() {
@@ -29,11 +27,7 @@ Greeting g = new Greeting() {
 g.sayHello();
 ```
 
-This creates an anonymous class.
-
----
-
-### With Lambda
+## With Lambda
 
 ```java
 Greeting g = () -> System.out.println("Hello");
@@ -42,8 +36,6 @@ g.sayHello();
 ```
 
 Much shorter and easier to read.
-
----
 
 ## Syntax
 
@@ -109,8 +101,6 @@ Or even:
 list.sort((a, b) -> a.compareTo(b));
 ```
 
----
-
 ### forEach
 
 ```java
@@ -126,8 +116,6 @@ for (String name : names) {
     System.out.println(name);
 }
 ```
-
----
 
 ## Method References
 
@@ -146,8 +134,6 @@ names.forEach(System.out::println);
 ```
 
 This is called a **method reference**.
-
----
 
 ## Variable Capture
 
@@ -171,8 +157,6 @@ x++; // Compilation error
 
 Not allowed.
 
----
-
 ## How Lambda Works Internally
 
 Consider:
@@ -190,8 +174,6 @@ invokedynamic
 ```
 
 and generates the implementation dynamically using `LambdaMetafactory`, making lambdas generally more efficient than anonymous inner classes.
-
----
 
 ## Why Use Lambdas?
 

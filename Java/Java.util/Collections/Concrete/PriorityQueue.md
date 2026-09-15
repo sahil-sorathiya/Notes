@@ -83,8 +83,6 @@ boolean retainAll(Collection<?> c);
 void clear();
 ```
 
----
-
 ## `Queue` Methods
 
 ```java

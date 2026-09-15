@@ -10,8 +10,6 @@ public interface Comparator<T> {
 
 Unlike `Comparable`, the comparison logic is **outside the class**.
 
----
-
 ## Why do we need Comparator?
 
 Suppose you have:
@@ -38,8 +36,6 @@ You might want to sort employees:
 
 A class can have only **one** `compareTo()` implementation, but it can have **many** `Comparator`s.
 
----
-
 ## compare() Contract
 
 ```java
@@ -61,8 +57,6 @@ Comparator<Integer> c =
 System.out.println(c.compare(10, 20)); // negative
 ```
 
----
-
 ## Example: Sort by Salary
 
 ```java
@@ -81,8 +75,6 @@ or
 ```java
 Collections.sort(employees, bySalary);
 ```
-
----
 
 ## Using Comparator.comparing
 
@@ -103,8 +95,6 @@ Comparator<Employee> byName =
 ```
 
 (if getter exists)
-
----
 
 ## Comparing Primitive Fields
 
@@ -129,8 +119,6 @@ or
 (e1, e2) -> Integer.compare(e1.salary, e2.salary)
 ```
 
----
-
 ## Reverse Order
 
 Ascending:
@@ -147,8 +135,6 @@ Comparator<Employee> bySalaryDesc =
     Comparator.comparingInt((Employee emp) -> emp.salary)
               .reversed();
 ```
-
----
 
 ## Multiple Fields
 
@@ -168,8 +154,6 @@ Salary  Name
 50000   Bob
 70000   Charlie
 ```
-
----
 
 ## PriorityQueue Example
 
@@ -205,8 +189,6 @@ PriorityQueue<Node> pq =
     );
 ```
 
----
-
 ## TreeSet Example
 
 ```java
@@ -228,8 +210,6 @@ compare(a, b) == 0
 ```
 
 then `TreeSet` treats them as the same element.
-
----
 
 ## Common Utility Methods
 
@@ -262,8 +242,6 @@ Comparator<String> c =
         Comparator.naturalOrder()
     );
 ```
-
----
 
 ## Comparable vs Comparator
 

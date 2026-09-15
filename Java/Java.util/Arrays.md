@@ -12,8 +12,6 @@ Arrays.toString(arr);
 
 Think of it as the **`Collections` utility class for arrays**.
 
----
-
 # 1. `Arrays.toString()`
 
 Used to convert a **1D array** into a readable string.
@@ -56,8 +54,6 @@ System.out.println(Arrays.toString(arr));
 [Java, C++, Python]
 ```
 
----
-
 # 2. `Arrays.deepToString()`
 
 For **multidimensional arrays**.
@@ -93,8 +89,6 @@ Arrays.deepToString(arr);
 
 for arrays containing other arrays.
 
----
-
 # 3. `Arrays.sort()`
 
 Probably the most frequently used method.
@@ -116,8 +110,6 @@ Output:
 It **modifies the original array**.
 
 It does not create a sorted copy.
-
----
 
 ## Sort a range
 
@@ -145,8 +137,6 @@ So the range is:
 
 This is consistent with Java's other range APIs.
 
----
-
 # 4. Sorting object arrays
 
 You can sort:
@@ -172,8 +162,6 @@ Result:
 ```text
 [apple, cat, dog]
 ```
-
----
 
 # 5. Sorting with a Comparator
 
@@ -202,8 +190,6 @@ For records/classes, you can do:
 ```java
 Arrays.sort(arr, Comparator.comparingInt(Person::age));
 ```
-
----
 
 # 6. `Arrays.parallelSort()`
 
@@ -237,8 +223,6 @@ Arrays.sort(arr);
 
 is generally perfectly fine.
 
----
-
 # 7. `Arrays.binarySearch()`
 
 Searches for an element using **binary search**.
@@ -267,8 +251,6 @@ int index = Arrays.binarySearch(arr, 7);
 ```
 
 Otherwise, the result is not meaningful.
-
----
 
 ## What if the element doesn't exist?
 
@@ -312,8 +294,6 @@ Result:
 -4
 ```
 
----
-
 # 8. `Arrays.fill()`
 
 Fills an entire array with a value.
@@ -340,8 +320,6 @@ int[] dist = new int[n];
 Arrays.fill(dist, Integer.MAX_VALUE);
 ```
 
----
-
 ## Fill a range
 
 ```java
@@ -361,8 +339,6 @@ Again:
 ```text
 [fromInclusive, toExclusive)
 ```
-
----
 
 # 9. `Arrays.copyOf()`
 
@@ -389,8 +365,6 @@ copy[0] = 100;
 System.out.println(arr[0]);  // 1
 System.out.println(copy[0]); // 100
 ```
-
----
 
 ## Interesting: change the size
 
@@ -448,8 +422,6 @@ for (int i = 0; i < a.length; i++) {
 }
 ```
 
----
-
 ### If you want a deep copy
 
 You need to copy each inner array:
@@ -480,8 +452,6 @@ Arrays.copyOf(a, ...)
 This same shallow-copy concept is important for `Object[]` as well, not just multidimensional arrays.
 
 
----
-
 # 10. `Arrays.copyOfRange()`
 
 Copies a particular range.
@@ -503,8 +473,6 @@ Again:
 ```text
 [fromInclusive, toExclusive)
 ```
-
----
 
 # 11. `Arrays.equals()`
 
@@ -542,8 +510,6 @@ So:
 Arrays.equals()     → same contents?
 ```
 
----
-
 # 12. `Arrays.deepEquals()`
 
 For multidimensional arrays:
@@ -576,8 +542,6 @@ Arrays.deepEquals()
 
 when the arrays may contain nested arrays.
 
----
-
 # 13. `Arrays.hashCode()`
 
 Generates a hash code based on the **contents** of a 1D array.
@@ -598,8 +562,6 @@ if the arrays have equal contents, assuming the same element values.
 
 This is useful when implementing `hashCode()` for a class containing arrays.
 
----
-
 # 14. `Arrays.deepHashCode()`
 
 For nested arrays:
@@ -614,8 +576,6 @@ int hash = Arrays.deepHashCode(arr);
 ```
 
 It recursively calculates the hash based on nested contents.
-
----
 
 # 15. `Arrays.mismatch()`
 
@@ -657,8 +617,6 @@ returns:
 -1
 ```
 
----
-
 # 16. `Arrays.compare()`
 
 Lexicographically compares two arrays.
@@ -698,8 +656,6 @@ For example:
 
 The first differing element determines the result.
 
----
-
 # 17. `Arrays.compareUnsigned()`
 
 For integer primitive arrays, Java also has:
@@ -719,8 +675,6 @@ For example, this matters for values such as:
 because its bit representation can be interpreted differently when treated as unsigned.
 
 You'll rarely need this in normal application code, but it can matter in low-level/network/binary-data code.
-
----
 
 # 18. `Arrays.setAll()`
 
@@ -752,8 +706,6 @@ Result:
 [10, 11, 12, 13, 14]
 ```
 
----
-
 # 19. `Arrays.parallelSetAll()`
 
 Same basic idea, but the computation can be performed in parallel:
@@ -769,8 +721,6 @@ Result:
 ```
 
 Useful when generating large arrays with expensive independent computations.
-
----
 
 # 20. `Arrays.asList()`
 
@@ -813,8 +763,6 @@ But you can modify existing elements:
 list.set(0, "X"); // ✅
 ```
 
----
-
 # 21. The primitive-array trap with `asList()`
 
 This is particularly important:
@@ -844,8 +792,6 @@ Arrays.asList(new int[]{1, 2, 3})
 creates a list containing **one `int[]`**.
 
 For primitive arrays, use streams or manually box the values if you need `List<Integer>`.
-
----
 
 # 22. `Arrays.stream()`
 
@@ -888,8 +834,6 @@ Arrays.stream(arr)
       .forEach(System.out::println);
 ```
 
----
-
 # 23. `Arrays.parallelPrefix()`
 
 This is a more advanced one.
@@ -919,8 +863,6 @@ Because:
 
 You can use other associative operations too.
 
----
-
 # 24. `Arrays.parallelPrefix()` with multiplication
 
 ```java
@@ -935,8 +877,6 @@ Result:
 [1, 2, 6, 24]
 ```
 
----
-
 # 25. `Arrays.parallelPrefix()` range version
 
 You can also specify:
@@ -950,8 +890,6 @@ Again:
 ```text
 [fromInclusive, toExclusive)
 ```
-
----
 
 # The methods you should know first
 

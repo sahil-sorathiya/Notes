@@ -216,20 +216,20 @@
 # 7. Java I/O
 
 ### File Handling
-- File Class
-- Reading Files
-- Writing Files
+- File Class ✅
+- Reading Files ✅
+- Writing Files ✅
 
 ### Streams
-- InputStream
-- OutputStream
-- Reader
-- Writer
+- InputStream ✅
+- OutputStream ✅
+- Reader ✅
+- Writer ✅
 
 ### Serialization
-- Serializable Interface
-- Object Streams
-- Externalization
+- Serializable Interface ✅
+- Object Streams ✅
+- Externalization ✅
 
 ---
 
@@ -247,29 +247,29 @@
 # 9. Multithreading and Concurrency
 
 ### Basics
-- Thread Class
-- Runnable Interface
-- Life Cycle of Threads
+- Thread Class ✅
+- Runnable Interface ✅
+- Life Cycle of Threads ✅
 
 ### Thread Synchronization
-- synchronized
-- Locks
-- Deadlock
+- synchronized ✅
+- Locks ✅
+- Atomic Classes ✅
+- Semaphore ✅
+- CountDownLatch ✅
+- CyclicBarrier ✅
 
 ### Advanced Concurrency
-- Executor Framework
-- Callable
-- Future
-- CompletableFuture
-- ForkJoinPool
-- CountDownLatch
-- CyclicBarrier
-- Semaphore
-- Atomic Classes
+- Executor Framework ✅
+- Thread Pool ✅
+- ForkJoinPool ✅
+- Callable ✅
+- Future ✅
+- CompletableFuture ✅
 
 ### Concurrent Collections
-- ConcurrentHashMap
-- CopyOnWriteArrayList
+- ConcurrentHashMap ✅
+- CopyOnWriteArrayList ✅ 
 
 ---
 
@@ -297,28 +297,28 @@
 # 11. Stream API
 
 ### Streams
-- Creation of Streams
-- Intermediate Operations
-- Terminal Operations
+- Creation of Streams ✅
+- Intermediate Operations ✅
+- Terminal Operations ✅
 
 ### Common Operations
-- filter
-- map
-- flatMap
-- distinct
-- sorted
-- limit
-- reduce
-- collect
+- filter ✅
+- map ✅
+- flatMap ✅
+- distinct ✅
+- sorted ✅
+- limit ✅
+- reduce ✅
+- collect ✅
 
 ### Collectors
-- groupingBy
-- partitioningBy
-- joining
-- counting
-- summarizing
+- groupingBy ✅
+- partitioningBy ✅
+- joining ✅
+- counting ✅
+- summarizing ✅
 
-### Parallel Streams
+### Parallel Streams ✅
 
 ---
 

@@ -15,8 +15,6 @@ System.out.println(sb);
 
 Unlike `String`, the existing object is modified.
 
----
-
 ## String vs StringBuilder vs StringBuffer
 
 |              | `String`    | `StringBuilder`            | `StringBuffer`              |
@@ -35,8 +33,6 @@ StringBuilder → mutable + not synchronized
 StringBuffer  → mutable + synchronized
 ```
 
----
-
 ## Why is StringBuffer thread-safe?
 
 Its modification methods are synchronized.
@@ -52,8 +48,6 @@ sb.append("Hello");
 `append()` is synchronized, so if multiple threads try to modify the same `StringBuffer`, Java ensures that the operation is controlled between threads.
 
 This makes it safer for shared mutable data, but synchronization adds some overhead.
-
----
 
 ## Methods
 
@@ -89,8 +83,6 @@ sb.reverse();
 System.out.println(sb);
 ```
 
----
-
 ## Constructors
 
 `StringBuffer` has **4 commonly listed constructors**, similar to `StringBuilder`:
@@ -110,8 +102,6 @@ StringBuffer b = new StringBuffer(100);
 StringBuffer c = new StringBuffer("Hello");
 StringBuffer d = new StringBuffer((CharSequence) "Hello");
 ```
-
----
 
 ## Which one should you use?
 

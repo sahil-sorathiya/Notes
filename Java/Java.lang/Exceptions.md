@@ -36,8 +36,6 @@ OutOfMemoryError
 
 Represents conditions that an application may reasonably handle.
 
----
-
 # 2. Checked vs unchecked exceptions
 
 This is one of the **most important concepts** in Java.
@@ -79,8 +77,6 @@ void readFile() throws FileNotFoundException {
 }
 ```
 
----
-
 ## Unchecked exceptions
 
 **These are direct subclasses of `RuntimeException`.**
@@ -120,8 +116,6 @@ try {
 }
 ```
 
----
-
 # 3. `try-catch`
 
 Use `try` for code that might throw an exception:
@@ -146,8 +140,6 @@ catch
  ▼
 continue program
 ```
-
----
 
 # 4. `finally`
 
@@ -190,8 +182,6 @@ Always executed
 
 `finally` is commonly used for cleanup, although for resources Java generally prefers **try-with-resources**.
 
----
-
 # 5. `throw`
 
 `throw` is used when **you explicitly want to throw an exception**.
@@ -211,8 +201,6 @@ throw new IllegalArgumentException(...)
       ↑
       create exception object
 ```
-
----
 
 # 6. `throws`
 
@@ -243,8 +231,6 @@ throw   → actually throw an exception
 throws  → declare that a method may throw an exception
 ```
 
----
-
 # 7. Multiple exceptions
 
 You can have multiple `catch` blocks:
@@ -274,8 +260,6 @@ catch (ArithmeticException e) {   // unreachable
 
 Because `ArithmeticException` is already caught by `Exception`.
 
----
-
 # 8. Multi-catch
 
 Java also allows:
@@ -289,8 +273,6 @@ try {
 ```
 
 Useful when different exceptions need identical handling.
-
----
 
 # 9. Exception object
 
@@ -325,8 +307,6 @@ throw new IllegalArgumentException("Invalid age");
 ```text
 Invalid age
 ```
-
----
 
 # 10. Stack trace
 
@@ -372,8 +352,6 @@ c()
 exception
 ```
 
----
-
 # 11. Exception propagation
 
 Suppose:
@@ -418,8 +396,6 @@ public static void main(String[] args) {
 
 then propagation stops at `main()`.
 
----
-
 # 12. Custom exceptions
 
 You can create your own exception.
@@ -463,8 +439,6 @@ or unchecked:
 ```java
 extends RuntimeException
 ```
-
----
 
 ## The big picture
 

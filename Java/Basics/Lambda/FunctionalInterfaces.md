@@ -1,5 +1,5 @@
 
-## Functional Interfaces
+# Functional Interfaces
 
 * Interfaces with exactly one abstract method
 * A lambda can only be assigned to a **functional interface**.
@@ -27,17 +27,13 @@ Output:
 30
 ```
 
----
-
-## Common Functional Interfaces
+# Common Functional Interfaces
 
 These are the six most important **built-in functional interfaces** in Java's `java.util.function` package. They are heavily used with **lambda expressions**, **Streams API**, and **method references**.
 
 A functional interface has exactly **one abstract method**.
 
----
-
-# 1. Predicate<T>
+## 1. Predicate<T>
 
 Represents a function that takes an input and returns a **boolean**.
 
@@ -93,9 +89,7 @@ Predicate<Integer> positiveAndEven =
         positive.and(even);
 ```
 
----
-
-# 2. Function<T, R>
+## 2. Function<T, R>
 
 Represents a function that takes one value and returns another value.
 
@@ -157,9 +151,7 @@ Result:
 11
 ```
 
----
-
-# 3. Consumer<T>
+## 3. Consumer<T>
 
 Represents an operation that accepts an input and returns **nothing**.
 
@@ -213,9 +205,7 @@ HelloHello!
 
 (Each consumer receives the same input.)
 
----
-
-# 4. Supplier<T>
+## 4. Supplier<T>
 
 Represents a source of values.
 
@@ -247,9 +237,7 @@ Supplier<List<String>> listSupplier =
 List<String> list = listSupplier.get();
 ```
 
----
-
-# 5. UnaryOperator<T>
+## 5. UnaryOperator<T>
 
 A special case of `Function<T, T>`.
 
@@ -294,9 +282,7 @@ list.replaceAll(String::toUpperCase);
 
 `replaceAll()` expects a `UnaryOperator`.
 
----
-
-# 6. BinaryOperator<T>
+## 6. BinaryOperator<T>
 
 A special case of `BiFunction<T, T, T>`.
 
@@ -336,8 +322,6 @@ int sum = nums.stream()
 
 The lambda is a `BinaryOperator<Integer>`.
 
----
-
 # Relationship Diagram
 
 ```text
@@ -361,8 +345,6 @@ BinaryOperator<T>
     (T,T) -> T
     extends BiFunction<T,T,T>
 ```
-
----
 
 # Stream API Mapping
 

@@ -8,8 +8,6 @@ All Methods of Vector
 public Stack();
 ```
 
----
-
 ### Stack Operations
 
 ```java
